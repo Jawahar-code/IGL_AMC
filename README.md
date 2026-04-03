@@ -1,9 +1,6 @@
 # AMC DASHBOARD - SETUP INSTRUCTIONS
 
-=============================
-LOGIN CREDENTIALS
-=============================
-
+## LOGIN CREDENTIALS
 Admin Account:
 - Email: adminigl@yopmail.com
 - Password: admin123
@@ -14,10 +11,7 @@ Employee Account:
 - Password: emp123
 - Role: Employee (Limited access to assigned tasks and contracts)
 
-================================
-INSTALLATION INSTRUCTIONS
-================================
-
+## INSTALLATION INSTRUCTIONS
 PREREQUISITES:
 - Node.js (version 14 or higher)
 - npm (comes with Node.js)
@@ -68,19 +62,13 @@ STEP 4: RUNNING THE APPLICATION
 
 3. Open browser and navigate to: http://localhost:3000
 
-================================
-TESTING THE APPLICATION
-================================
-
+## TESTING THE APPLICATION
 1. Go to login page
 2. Use either Admin or Employee credentials above
 3. Admin users will see full dashboard with user management
 4. Employee users will see limited dashboard with assigned tasks
 
-================================
-FEATURES TO TEST
-================================
-
+## FEATURES TO TEST
 Admin Features:
 - User management and approval
 - Full contract CRUD operations
@@ -94,10 +82,7 @@ Employee Features:
 - Personal profile management
 - Limited dashboard analytics
 
-================================
-TROUBLESHOOTING
-================================
-
+## TROUBLESHOOTING
 If servers don't start:
 1. Check if ports 3000 and 5000 are available
 2. Verify MySQL database connection
@@ -109,9 +94,7 @@ Database connection issues:
 2. Check database credentials in .env file
 3. Ensure database 'amc_dashboard' exists
 
-================================
-ADDITIONAL NOTES
-================================
+## ADDITIONAL NOTES
 
 - The application uses JWT tokens for authentication
 - Email notifications require SMTP configuration
@@ -119,4 +102,4 @@ ADDITIONAL NOTES
 - Role-based access control is enforced on all routes
 - The application supports responsive design for mobile devices
 
-For support or issues, contact: M.S.Jawahar (8810577805)
+For support or issues, contact: M.S.Jawahar (8810577805) (jawaharms.work@gmail.com)
